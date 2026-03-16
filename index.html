@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<title>Voyage Spatial</title>
+
+<style>
+
+body{
+margin:0;
+font-family:Arial;
+background:black;
+color:white;
+scroll-behavior:smooth;
+}
+
+/* HEADER */
+
+header{
+text-align:center;
+padding:40px;
+background:linear-gradient(#020024,#090979,#000);
+}
+
+/* MENU */
+
+nav{
+background:#111;
+padding:15px;
+text-align:center;
+position:sticky;
+top:0;
+}
+
+nav a{
+color:white;
+margin:20px;
+text-decoration:none;
+font-size:18px;
+}
+
+nav a:hover{
+color:#00ccff;
+}
+
+/* SECTIONS */
+
+section{
+padding:60px;
+text-align:center;
+}
+
+/* CARTES PLANETES */
+
+.card{
+display:inline-block;
+width:220px;
+margin:15px;
+background:#111;
+border-radius:10px;
+overflow:hidden;
+}
+
+.card img{
+width:100%;
+height:160px;
+object-fit:cover;
+}
+
+.card h3{
+padding:10px;
+}
+
+/* FORMULAIRE */
+
+form{
+background:#111;
+width:300px;
+margin:auto;
+padding:25px;
+border-radius:10px;
+}
+
+input, select{
+width:100%;
+padding:10px;
+margin:10px 0;
+border:none;
+border-radius:5px;
+}
+
+button{
+background:#00ccff;
+border:none;
+padding:10px;
+width:100%;
+font-size:16px;
+border-radius:5px;
+cursor:pointer;
+}
+
+button:hover{
+background:#0099cc;
+}
+
+footer{
+background:#111;
+padding:20px;
+text-align:center;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>🚀 Voyage dans l'Espace</h1>
+<p>Découvrez les destinations spatiales</p>
+</header>
+
+<nav>
+<a href="#accueil">Accueil</a>
+<a href="#destinations">Destinations</a>
+<a href="#reservation">Réservation</a>
+</nav>
+
+<!-- ACCUEIL -->
+
+<section id="accueil">
+<h2>Accueil</h2>
+<p>Bienvenue dans notre agence de voyage spatial. Explorez les planètes et réservez votre aventure dans l'univers.</p>
+</section>
+
+<!-- DESTINATIONS -->
+
+<section id="destinations">
+
+<h2>Destinations de Voyage</h2>
+
+<div class="card">
+<img src="terre.jpg">
+<h3>Terre</h3>
+</div>
+
+<div class="card">
+<img src="mars.jpg">
+<h3>Mars</h3>
+</div>
+
+<div class="card">
+<img src="1.jpg">
+<h3>Saturne</h3>
+</div>
+
+<div class="card">
+<img src="2.jpg">
+<h3>Jupiter</h3>
+</div>
+
+<div class="card">
+<img src="lune.jpg">
+<h3>Lune</h3>
+</div>
+
+<div class="card">
+<img src="venus.jpg">
+<h3>Vénus</h3>
+</div>
+
+<div class="card">
+<img src="Neptune.jpg">
+<h3>Neptune</h3>
+</div>
+
+</section>
+
+<!-- RESERVATION -->
+
+<section id="reservation">
+
+<h2>Réservation</h2>
+
+<form>
+
+<input type="text" placeholder="Votre nom" required>
+
+<input type="email" placeholder="Votre email" required>
+
+<select required>
+<option>Choisir une destination</option>
+<option>Mars</option>
+<option>Saturne</option>
+<option>Jupiter</option>
+<option>Lune</option>
+<option>Vénus</option>
+<option>Neptune</option>
+</select>
+
+<input type="date" required>
+
+<button type="submit">Réserver 🚀</button>
+
+</form>
+
+</section>
+
+<footer>
+<p>© 2026 Voyage Spatial</p>
+</footer>
+
+</body>
+</html>
